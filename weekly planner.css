@@ -1,0 +1,85 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f4f6f9;
+  color: #222;
+  transition: 0.3s;
+}
+
+.dark {
+  background: #121212;
+  color: white;
+}
+
+header {
+  background: #2d6cdf;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+.top-bar, .controls {
+  display: flex;
+  gap: 10px;
+  padding: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+input, select, button {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+button {
+  background: #2d6cdf;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.task {
+  background: white;
+  margin: 10px auto;
+  padding: 10px;
+  border-radius: 10px;
+  max-width: 650px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.dark .task {
+  background: #1e1e1e;
+}
+
+.done {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.status {
+  font-size: 12px;
+  padding: 3px 6px;
+  border-radius: 5px;
+}
+
+.status.done { background: green; color: white; }
+.status.pending { background: orange; color: white; }
+.status.overdue { background: red; color: white; }
+
+.progress-container {
+  width: 90%;
+  margin: 10px auto;
+  background: #ddd;
+  height: 10px;
+  border-radius: 10px;
+}
+
+#progressBar {
+  height: 10px;
+  width: 0%;
+  background: #2d6cdf;
+  border-radius: 10px;
+}

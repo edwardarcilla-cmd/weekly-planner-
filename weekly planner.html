@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Weekly Work Organizer v2</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+
+<body>
+  <header>
+    <h1>📚 Weekly Work Organizer</h1>
+    <p>Aii Language Center Term Planner (Weeks 1–10)</p>
+
+    <button onclick="toggleDarkMode()">🌙 Dark Mode</button>
+  </header>
+
+  <div class="top-bar">
+    <select id="weekSelect"></select>
+
+    <input id="searchInput" placeholder="Search tasks..." oninput="render()" />
+
+    <select id="filterSelect" onchange="render()">
+      <option value="all">All</option>
+      <option value="pending">Pending</option>
+      <option value="done">Done</option>
+      <option value="overdue">Overdue</option>
+    </select>
+  </div>
+
+  <div class="controls">
+    <input id="taskInput" placeholder="Task..." />
+    <input id="dateInput" type="date" />
+    <button onclick="addTask()">Add Task</button>
+  </div>
+
+  <div class="progress-container">
+    <div id="progressBar"></div>
+  </div>
+
+  <div id="taskList"></div>
+
+  <footer>
+    <button onclick="exportData()">Export</button>
+    <input type="file" id="importFile" />
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
